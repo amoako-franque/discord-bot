@@ -241,3 +241,4 @@ For issues, questions, or contributions, please open an issue on the GitHub repo
 
 **Note**: Make sure to keep your `.env` file secure and never commit it to version control. The `.gitignore` file is configured to exclude it automatically.
 
+
